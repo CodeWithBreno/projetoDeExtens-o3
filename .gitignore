@@ -1,0 +1,27 @@
+# Arquivos de instrução específicos (substituídos por INSTRUCOES_EXECUCAO.md)
+COMO_EXECUTAR_COM_API.md
+COMO_EXECUTAR_COM_DADOS_FICTICIOS.md
+
+# Segurança - NUNCA commitar API keys
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

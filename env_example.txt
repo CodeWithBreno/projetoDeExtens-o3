@@ -1,0 +1,9 @@
+# INSTRUÇÕES PARA CONFIGURAR A API KEY
+# ======================================
+# 1. Renomeie este arquivo para .env (ou crie um arquivo .env na raiz do projeto)
+# 2. Adicione sua chave da API Google Places:
+#
+# GOOGLE_PLACES_API_KEY=sua_chave_api_aqui
+#
+# 3. Obtenha a chave em: https://console.cloud.google.com/apis/credentials
+# 4. Ative a API "Places API" no seu projeto Google Cloud

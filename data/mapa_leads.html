@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d7e2be6917659519098933c69aa8e572 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d7e2be6917659519098933c69aa8e572" ></div>
+        
+    <div style='position:fixed;bottom:50px;left:50px;z-index:1000;background:white;padding:10px;border:2px solid grey;border-radius:5px;'><p><b>Qualidade do Lead</b></p><p><span style='color:green'>●</span> Alta (≥4.5)</p><p><span style='color:orange'>●</span> Média (3.0-4.5)</p><p><span style='color:red'>●</span> Baixa (&lt;3.0)</p></div>
+</body>
+<script>
+    
+    
+            var map_d7e2be6917659519098933c69aa8e572 = L.map(
+                "map_d7e2be6917659519098933c69aa8e572",
+                {
+                    center: [-23.5505, -46.6333],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_16f2732e0317d8db2f8881efcfc28362 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_16f2732e0317d8db2f8881efcfc28362.addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+            var circle_381b7689381d35bd29497a8d770ddf6d = L.circle(
+                [-23.5505, -46.6333],
+                {"bubblingMouseEvents": true, "color": "#3186cc", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3186cc", "fillOpacity": 0.15, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_272f9ca9c1054f6b4b32db7fbedeb0fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f0ffeb40d1a278a2f927c6b49499fad = $(`<div id="html_0f0ffeb40d1a278a2f927c6b49499fad" style="width: 100.0%; height: 100.0%;">Raio de distribuição: 5 km</div>`)[0];
+                popup_272f9ca9c1054f6b4b32db7fbedeb0fa.setContent(html_0f0ffeb40d1a278a2f927c6b49499fad);
+            
+        
+
+        circle_381b7689381d35bd29497a8d770ddf6d.bindPopup(popup_272f9ca9c1054f6b4b32db7fbedeb0fa)
+        ;
+
+        
+    
+    
+            var marker_cd046c08d48913960244d742a8ed3c73 = L.marker(
+                [-23.5505, -46.6333],
+                {
+}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+            var icon_548daeda59c9f4737f675255943e804d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4ef9694143f8675df32a8e7110f4b003 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a529d88706a152050394d45d7f05ef86 = $(`<div id="html_a529d88706a152050394d45d7f05ef86" style="width: 100.0%; height: 100.0%;"><b>Centro de Distribuição</b></div>`)[0];
+                popup_4ef9694143f8675df32a8e7110f4b003.setContent(html_a529d88706a152050394d45d7f05ef86);
+            
+        
+
+        marker_cd046c08d48913960244d742a8ed3c73.bindPopup(popup_4ef9694143f8675df32a8e7110f4b003)
+        ;
+
+        
+    
+    
+                marker_cd046c08d48913960244d742a8ed3c73.setIcon(icon_548daeda59c9f4737f675255943e804d);
+            
+    
+            tile_layer_16f2732e0317d8db2f8881efcfc28362.addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+                marker_cd046c08d48913960244d742a8ed3c73.setIcon(icon_548daeda59c9f4737f675255943e804d);
+            
+    
+            var circle_marker_2c3c5b751db6018ee851f906e343bb6a = L.circleMarker(
+                [-23.539346, -46.671299],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_12d5aae9f8c3ec5a476c73901dff890c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ebf8468c18b6831e684ee13d691d6026 = $(`<div id="html_ebf8468c18b6831e684ee13d691d6026" style="width: 100.0%; height: 100.0%;">     <b>Café do Centro</b><br>     Rua das Flores, 2333 - São Paulo, SP<br>     Rating: 4.0 (12 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_12d5aae9f8c3ec5a476c73901dff890c.setContent(html_ebf8468c18b6831e684ee13d691d6026);
+            
+        
+
+        circle_marker_2c3c5b751db6018ee851f906e343bb6a.bindPopup(popup_12d5aae9f8c3ec5a476c73901dff890c)
+        ;
+
+        
+    
+    
+            var circle_marker_454f4bb10c550b0a0597d9ba1f22411c = L.circleMarker(
+                [-23.583545, -46.639546],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_1da09ee84bd537bb07009cd29eca4705 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a9db6c09710f8309f73633d815c26dc2 = $(`<div id="html_a9db6c09710f8309f73633d815c26dc2" style="width: 100.0%; height: 100.0%;">     <b>Bistrô da Praça</b><br>     Av. Paulista, 2398 - São Paulo, SP<br>     Rating: 2.7 (5 avaliações)<br>     Qualidade: Baixa     </div>`)[0];
+                popup_1da09ee84bd537bb07009cd29eca4705.setContent(html_a9db6c09710f8309f73633d815c26dc2);
+            
+        
+
+        circle_marker_454f4bb10c550b0a0597d9ba1f22411c.bindPopup(popup_1da09ee84bd537bb07009cd29eca4705)
+        ;
+
+        
+    
+    
+            var circle_marker_fb213ad2b7ea9fb41f54ee6f2f8a1405 = L.circleMarker(
+                [-23.574593, -46.621309],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_0c15b065d32ff89fc3e4cd80a4001309 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_aac9029080313f02ae1f65a0091aeec2 = $(`<div id="html_aac9029080313f02ae1f65a0091aeec2" style="width: 100.0%; height: 100.0%;">     <b>Espresso Bar</b><br>     Rua Augusta, 126 - São Paulo, SP<br>     Rating: 4.0 (120 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_0c15b065d32ff89fc3e4cd80a4001309.setContent(html_aac9029080313f02ae1f65a0091aeec2);
+            
+        
+
+        circle_marker_fb213ad2b7ea9fb41f54ee6f2f8a1405.bindPopup(popup_0c15b065d32ff89fc3e4cd80a4001309)
+        ;
+
+        
+    
+    
+            var circle_marker_ed1a7378b737edb197b0d41ea99bebba = L.circleMarker(
+                [-23.529795, -46.660527],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_b96265d45917110c97281bf9b79b2633 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6be23b62482ab0566535ae5c551e4bc8 = $(`<div id="html_6be23b62482ab0566535ae5c551e4bc8" style="width: 100.0%; height: 100.0%;">     <b>Café com Prosa</b><br>     Rua Consolação, 1478 - São Paulo, SP<br>     Rating: 4.1 (45 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_b96265d45917110c97281bf9b79b2633.setContent(html_6be23b62482ab0566535ae5c551e4bc8);
+            
+        
+
+        circle_marker_ed1a7378b737edb197b0d41ea99bebba.bindPopup(popup_b96265d45917110c97281bf9b79b2633)
+        ;
+
+        
+    
+    
+            var circle_marker_e55778a18a8dca3c06461627fa66a417 = L.circleMarker(
+                [-23.582323, -46.642906],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_69d7cc7f0c64c5f03d1d5970cce31991 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_51dde9ee2bb8617955f4ea8d8efb7549 = $(`<div id="html_51dde9ee2bb8617955f4ea8d8efb7549" style="width: 100.0%; height: 100.0%;">     <b>Brew House</b><br>     Rua Oscar Freire, 277 - São Paulo, SP<br>     Rating: 4.2 (120 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_69d7cc7f0c64c5f03d1d5970cce31991.setContent(html_51dde9ee2bb8617955f4ea8d8efb7549);
+            
+        
+
+        circle_marker_e55778a18a8dca3c06461627fa66a417.bindPopup(popup_69d7cc7f0c64c5f03d1d5970cce31991)
+        ;
+
+        
+    
+    
+            var circle_marker_dd4097b6c96c17c531d552aa29c60294 = L.circleMarker(
+                [-23.532121, -46.630402],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_30721cd00937063fd6beaafefed98f39 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7bf0aed13ae00aa45d151179df6427d6 = $(`<div id="html_7bf0aed13ae00aa45d151179df6427d6" style="width: 100.0%; height: 100.0%;">     <b>Padaria Pão Quente</b><br>     Rua Bela Cintra, 1581 - São Paulo, SP<br>     Rating: 4.2 (120 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_30721cd00937063fd6beaafefed98f39.setContent(html_7bf0aed13ae00aa45d151179df6427d6);
+            
+        
+
+        circle_marker_dd4097b6c96c17c531d552aa29c60294.bindPopup(popup_30721cd00937063fd6beaafefed98f39)
+        ;
+
+        
+    
+    
+            var circle_marker_eef6dcee30e6383d289e856af240db91 = L.circleMarker(
+                [-23.544312, -46.616934],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_294645d51fd7d23e9570469b107916f4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4364e0e19b5c0f4d97607664dca3e21a = $(`<div id="html_4364e0e19b5c0f4d97607664dca3e21a" style="width: 100.0%; height: 100.0%;">     <b>Forninho da Vila</b><br>     Rua Haddock Lobo, 426 - São Paulo, SP<br>     Rating: 2.7 (120 avaliações)<br>     Qualidade: Baixa     </div>`)[0];
+                popup_294645d51fd7d23e9570469b107916f4.setContent(html_4364e0e19b5c0f4d97607664dca3e21a);
+            
+        
+
+        circle_marker_eef6dcee30e6383d289e856af240db91.bindPopup(popup_294645d51fd7d23e9570469b107916f4)
+        ;
+
+        
+    
+    
+            var circle_marker_f65fd4c7a1b4ac90eccfcc21c3513df1 = L.circleMarker(
+                [-23.522075, -46.603981],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_dae7b5d0028ae23a2cd4dc538601e1c9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b9f863c35a1e6131c0ef2070bbd8b8c6 = $(`<div id="html_b9f863c35a1e6131c0ef2070bbd8b8c6" style="width: 100.0%; height: 100.0%;">     <b>Pão de Ló</b><br>     Al. Santos, 766 - São Paulo, SP<br>     Rating: 4.3 (350 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_dae7b5d0028ae23a2cd4dc538601e1c9.setContent(html_b9f863c35a1e6131c0ef2070bbd8b8c6);
+            
+        
+
+        circle_marker_f65fd4c7a1b4ac90eccfcc21c3513df1.bindPopup(popup_dae7b5d0028ae23a2cd4dc538601e1c9)
+        ;
+
+        
+    
+    
+            var circle_marker_009aec6b7e3ee80840ad867bbf42daa9 = L.circleMarker(
+                [-23.560886, -46.656539],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_3a3c2cc394718546a38c59c1084a5128 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ac06a1ad70487090e18419d8e7fbdf01 = $(`<div id="html_ac06a1ad70487090e18419d8e7fbdf01" style="width: 100.0%; height: 100.0%;">     <b>Padaria Real</b><br>     Rua da Consolação, 800 - São Paulo, SP<br>     Rating: 4.8 (12 avaliações)<br>     Qualidade: Alta     </div>`)[0];
+                popup_3a3c2cc394718546a38c59c1084a5128.setContent(html_ac06a1ad70487090e18419d8e7fbdf01);
+            
+        
+
+        circle_marker_009aec6b7e3ee80840ad867bbf42daa9.bindPopup(popup_3a3c2cc394718546a38c59c1084a5128)
+        ;
+
+        
+    
+    
+            var circle_marker_992aa31873a6c95c4148ae86c39d1e31 = L.circleMarker(
+                [-23.547769, -46.653715],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_fd0541a4ac3b1b11dc6e48c7d375cb5c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e8e4d8e25df4d91e7ffa06baa0974780 = $(`<div id="html_e8e4d8e25df4d91e7ffa06baa0974780" style="width: 100.0%; height: 100.0%;">     <b>Cantinho do Pão</b><br>     Rua Pamplona, 1428 - São Paulo, SP<br>     Rating: 4.1 (45 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_fd0541a4ac3b1b11dc6e48c7d375cb5c.setContent(html_e8e4d8e25df4d91e7ffa06baa0974780);
+            
+        
+
+        circle_marker_992aa31873a6c95c4148ae86c39d1e31.bindPopup(popup_fd0541a4ac3b1b11dc6e48c7d375cb5c)
+        ;
+
+        
+    
+    
+            var circle_marker_865a284dc20bb0ddb431fc5950647a58 = L.circleMarker(
+                [-23.523072, -46.61122],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_c5149587a7f1fbd955704694892e23fe = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0bb8d214091b9b0e99b1aa4a9ded7657 = $(`<div id="html_0bb8d214091b9b0e99b1aa4a9ded7657" style="width: 100.0%; height: 100.0%;">     <b>Restaurante Sabor & Arte</b><br>     Rua Vergueiro, 1743 - São Paulo, SP<br>     Rating: 3.8 (350 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_c5149587a7f1fbd955704694892e23fe.setContent(html_0bb8d214091b9b0e99b1aa4a9ded7657);
+            
+        
+
+        circle_marker_865a284dc20bb0ddb431fc5950647a58.bindPopup(popup_c5149587a7f1fbd955704694892e23fe)
+        ;
+
+        
+    
+    
+            var circle_marker_96e05c856985b53a7d8319b13a746f3e = L.circleMarker(
+                [-23.569081, -46.656421],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_36119baa86f5e31f183c4ceb6799d9ee = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6bd8b92f1e17aceb1c2f980d2bd6176d = $(`<div id="html_6bd8b92f1e17aceb1c2f980d2bd6176d" style="width: 100.0%; height: 100.0%;">     <b>Cantina do Zé</b><br>     Rua Funchal, 970 - São Paulo, SP<br>     Rating: 4.8 (350 avaliações)<br>     Qualidade: Alta     </div>`)[0];
+                popup_36119baa86f5e31f183c4ceb6799d9ee.setContent(html_6bd8b92f1e17aceb1c2f980d2bd6176d);
+            
+        
+
+        circle_marker_96e05c856985b53a7d8319b13a746f3e.bindPopup(popup_36119baa86f5e31f183c4ceb6799d9ee)
+        ;
+
+        
+    
+    
+            var circle_marker_db137c54e7c6a7443bf304479f312770 = L.circleMarker(
+                [-23.538065, -46.641649],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_fc1f392e8451fc988cabf24c79fabaec = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0400540f69c355d36455533a65e4f81d = $(`<div id="html_0400540f69c355d36455533a65e4f81d" style="width: 100.0%; height: 100.0%;">     <b>Sabor da Terra</b><br>     Rua Oscar Freire, 671 - São Paulo, SP<br>     Rating: 4.3 (120 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_fc1f392e8451fc988cabf24c79fabaec.setContent(html_0400540f69c355d36455533a65e4f81d);
+            
+        
+
+        circle_marker_db137c54e7c6a7443bf304479f312770.bindPopup(popup_fc1f392e8451fc988cabf24c79fabaec)
+        ;
+
+        
+    
+    
+            var circle_marker_419622a1369763077a872f665dade0e9 = L.circleMarker(
+                [-23.57077, -46.628391],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_816b37e60e11ba1d037c490e7494d210 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4bd45350c7af124ec5ed68326e5cb149 = $(`<div id="html_4bd45350c7af124ec5ed68326e5cb149" style="width: 100.0%; height: 100.0%;">     <b>Casa da Comida</b><br>     Rua Bento Freitas, 1582 - São Paulo, SP<br>     Rating: 4.4 (890 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_816b37e60e11ba1d037c490e7494d210.setContent(html_4bd45350c7af124ec5ed68326e5cb149);
+            
+        
+
+        circle_marker_419622a1369763077a872f665dade0e9.bindPopup(popup_816b37e60e11ba1d037c490e7494d210)
+        ;
+
+        
+    
+    
+            var circle_marker_4d5c1b03f30f4a908f5bccabe58fb5d2 = L.circleMarker(
+                [-23.572954, -46.593497],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_14dcb0201108addf8758965d0bf5ee22 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c2427c2235d252f180ec5756968ca1da = $(`<div id="html_c2427c2235d252f180ec5756968ca1da" style="width: 100.0%; height: 100.0%;">     <b>Mesa Farta</b><br>     Rua Groenlândia, 549 - São Paulo, SP<br>     Rating: 3.9 (5 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_14dcb0201108addf8758965d0bf5ee22.setContent(html_c2427c2235d252f180ec5756968ca1da);
+            
+        
+
+        circle_marker_4d5c1b03f30f4a908f5bccabe58fb5d2.bindPopup(popup_14dcb0201108addf8758965d0bf5ee22)
+        ;
+
+        
+    
+    
+            var circle_marker_7f8da7d059aded872b3ed3e23ac7b004 = L.circleMarker(
+                [-23.578273, -46.660501],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_0c45946f4e387aa155af0ae16d769cfd = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_796ab1de01522f03ae53a04e5ab7b15b = $(`<div id="html_796ab1de01522f03ae53a04e5ab7b15b" style="width: 100.0%; height: 100.0%;">     <b>Buffet Celebração</b><br>     Rua das Flores, 1663 - São Paulo, SP<br>     Rating: 4.5 (890 avaliações)<br>     Qualidade: Alta     </div>`)[0];
+                popup_0c45946f4e387aa155af0ae16d769cfd.setContent(html_796ab1de01522f03ae53a04e5ab7b15b);
+            
+        
+
+        circle_marker_7f8da7d059aded872b3ed3e23ac7b004.bindPopup(popup_0c45946f4e387aa155af0ae16d769cfd)
+        ;
+
+        
+    
+    
+            var circle_marker_7ffbb878cd7d7dbb6cb6af47788634fd = L.circleMarker(
+                [-23.542829, -46.635856],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_191c56fc6369c5e3cfa1d13d65907a0c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1eb95fdf119f5688238cfc7a6210e4bc = $(`<div id="html_1eb95fdf119f5688238cfc7a6210e4bc" style="width: 100.0%; height: 100.0%;">     <b>Eventos & Sabores</b><br>     Av. Paulista, 569 - São Paulo, SP<br>     Rating: 4.4 (5 avaliações)<br>     Qualidade: Média     </div>`)[0];
+                popup_191c56fc6369c5e3cfa1d13d65907a0c.setContent(html_1eb95fdf119f5688238cfc7a6210e4bc);
+            
+        
+
+        circle_marker_7ffbb878cd7d7dbb6cb6af47788634fd.bindPopup(popup_191c56fc6369c5e3cfa1d13d65907a0c)
+        ;
+
+        
+    
+    
+            var circle_marker_c6b463c4c2e21d414b042b53f5b75731 = L.circleMarker(
+                [-23.535963, -46.630342],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_9b9b435ed5ba9f8251936d9b654cfca6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9a26ee3976cce15084cafc966698207a = $(`<div id="html_9a26ee3976cce15084cafc966698207a" style="width: 100.0%; height: 100.0%;">     <b>Buffet Festa</b><br>     Rua Augusta, 1302 - São Paulo, SP<br>     Rating: 4.5 (12 avaliações)<br>     Qualidade: Alta     </div>`)[0];
+                popup_9b9b435ed5ba9f8251936d9b654cfca6.setContent(html_9a26ee3976cce15084cafc966698207a);
+            
+        
+
+        circle_marker_c6b463c4c2e21d414b042b53f5b75731.bindPopup(popup_9b9b435ed5ba9f8251936d9b654cfca6)
+        ;
+
+        
+    
+    
+            var circle_marker_31ef938d879f4b2cf4921030d30e8a39 = L.circleMarker(
+                [-23.555719, -46.637002],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_9394c31d9250b2f549ee2b3393cf8910 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_60704cdba32188ca11d8fec622bef0fa = $(`<div id="html_60704cdba32188ca11d8fec622bef0fa" style="width: 100.0%; height: 100.0%;">     <b>Catering Premium</b><br>     Rua Consolação, 2150 - São Paulo, SP<br>     Rating: 4.8 (120 avaliações)<br>     Qualidade: Alta     </div>`)[0];
+                popup_9394c31d9250b2f549ee2b3393cf8910.setContent(html_60704cdba32188ca11d8fec622bef0fa);
+            
+        
+
+        circle_marker_31ef938d879f4b2cf4921030d30e8a39.bindPopup(popup_9394c31d9250b2f549ee2b3393cf8910)
+        ;
+
+        
+    
+    
+            var circle_marker_02450fff6176ba043a88fbe63f4a1a6a = L.circleMarker(
+                [-23.529543, -46.632685],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+        var popup_3bf608690a00b0b8c22c9e4c29ab02b5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3bd3cd03cf0aa62370948cdfc2ed395e = $(`<div id="html_3bd3cd03cf0aa62370948cdfc2ed395e" style="width: 100.0%; height: 100.0%;">     <b>Casamento do Sabor</b><br>     Rua Oscar Freire, 726 - São Paulo, SP<br>     Rating: 2.9 (45 avaliações)<br>     Qualidade: Baixa     </div>`)[0];
+                popup_3bf608690a00b0b8c22c9e4c29ab02b5.setContent(html_3bd3cd03cf0aa62370948cdfc2ed395e);
+            
+        
+
+        circle_marker_02450fff6176ba043a88fbe63f4a1a6a.bindPopup(popup_3bf608690a00b0b8c22c9e4c29ab02b5)
+        ;
+
+        
+    
+    
+            tile_layer_16f2732e0317d8db2f8881efcfc28362.addTo(map_d7e2be6917659519098933c69aa8e572);
+        
+    
+                marker_cd046c08d48913960244d742a8ed3c73.setIcon(icon_548daeda59c9f4737f675255943e804d);
+            
+</script>
+</html>

@@ -1,0 +1,21 @@
+﻿nome,endereco,rating,total_avaliacoes,latitude,longitude,keyword_encontrado
+Café do Centro,"Rua das Flores, 2333 - São Paulo, SP",4.0,12,-23.539346,-46.671299,cafeteria
+Bistrô da Praça,"Av. Paulista, 2398 - São Paulo, SP",2.7,5,-23.583545,-46.639546,cafeteria
+Espresso Bar,"Rua Augusta, 126 - São Paulo, SP",4.0,120,-23.574593,-46.621309,cafeteria
+Café com Prosa,"Rua Consolação, 1478 - São Paulo, SP",4.1,45,-23.529795,-46.660527,cafeteria
+Brew House,"Rua Oscar Freire, 277 - São Paulo, SP",4.2,120,-23.582323,-46.642906,cafeteria
+Padaria Pão Quente,"Rua Bela Cintra, 1581 - São Paulo, SP",4.2,120,-23.532121,-46.630402,padaria
+Forninho da Vila,"Rua Haddock Lobo, 426 - São Paulo, SP",2.7,120,-23.544312,-46.616934,padaria
+Pão de Ló,"Al. Santos, 766 - São Paulo, SP",4.3,350,-23.522075,-46.603981,padaria
+Padaria Real,"Rua da Consolação, 800 - São Paulo, SP",4.8,12,-23.560886,-46.656539,padaria
+Cantinho do Pão,"Rua Pamplona, 1428 - São Paulo, SP",4.1,45,-23.547769,-46.653715,padaria
+Restaurante Sabor & Arte,"Rua Vergueiro, 1743 - São Paulo, SP",3.8,350,-23.523072,-46.61122,restaurante
+Cantina do Zé,"Rua Funchal, 970 - São Paulo, SP",4.8,350,-23.569081,-46.656421,restaurante
+Sabor da Terra,"Rua Oscar Freire, 671 - São Paulo, SP",4.3,120,-23.538065,-46.641649,restaurante
+Casa da Comida,"Rua Bento Freitas, 1582 - São Paulo, SP",4.4,890,-23.57077,-46.628391,restaurante
+Mesa Farta,"Rua Groenlândia, 549 - São Paulo, SP",3.9,5,-23.572954,-46.593497,restaurante
+Buffet Celebração,"Rua das Flores, 1663 - São Paulo, SP",4.5,890,-23.578273,-46.660501,eventos
+Eventos & Sabores,"Av. Paulista, 569 - São Paulo, SP",4.4,5,-23.542829,-46.635856,eventos
+Buffet Festa,"Rua Augusta, 1302 - São Paulo, SP",4.5,12,-23.535963,-46.630342,eventos
+Catering Premium,"Rua Consolação, 2150 - São Paulo, SP",4.8,120,-23.555719,-46.637002,eventos
+Casamento do Sabor,"Rua Oscar Freire, 726 - São Paulo, SP",2.9,45,-23.529543,-46.632685,eventos

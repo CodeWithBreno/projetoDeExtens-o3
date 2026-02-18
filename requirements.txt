@@ -1,0 +1,10 @@
+# PEX III - Análise de Mercado e Expansão por Geolocalização
+# Dependências do projeto para coleta, análise e visualização de leads B2B
+
+pandas>=2.0.0          # Manipulação e análise de dados tabulares
+requests>=2.31.0       # Requisições HTTP para API do Google Places
+folium>=0.15.0         # Mapas interativos em HTML
+matplotlib>=3.7.0      # Visualizações estáticas
+seaborn>=0.12.0        # Visualizações estatísticas (distribuições, etc.)
+python-dotenv>=1.0.0   # Carregamento seguro de variáveis de ambiente (.env)
+jupyter>=1.0.0         # Ambiente de notebooks para análise exploratória
